@@ -1,0 +1,1 @@
+Projekt cwiczenia3 pokazuje pracę z gałęziami w Git oraz tworzenie Pull Requestów na GitHubie.
