@@ -51,7 +51,7 @@ Celem projektu jest zaprojektowanie aplikacji umożliwiającej szybkie i bezpiec
 
 ## Zarządzanie projektem (Trello)
 
-- Tablica Trello: Generator haseł – Dawid Dmoch
+ [Tablica Trello](https://trello.com/b/xi95DpIB/generator-hase%C5%82-dawid-dmoch)
 
 ---
 
