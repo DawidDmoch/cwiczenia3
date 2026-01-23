@@ -1,1 +1,1 @@
-To jest WERSJA B pierwszego zdania.
+To jest WERSJA FINALNA pierwszego zdania.
