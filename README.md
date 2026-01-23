@@ -2,13 +2,25 @@
 
 [![Check links](https://github.com/DawidDmoch/cwiczenia3/actions/workflows/link-checker.yml/badge.svg)](https://github.com/DawidDmoch/cwiczenia3/actions/workflows/link-checker.yml)
 
-Projekt przedstawia prostą aplikację do generowania losowych haseł.
+Projekt przedstawia prostą aplikację służącą do generowania losowych haseł na podstawie wybranych opcji.
 
-Opis:  
-Repozytorium do ćwiczeń z Git i GitHub
+---
 
-Autor:  
-Dawid Dmoch
+## Cel projektu
+
+Celem projektu jest zaprojektowanie aplikacji umożliwiającej szybkie i bezpieczne generowanie haseł o wybranej długości i strukturze.
+
+---
+
+## Główne funkcjonalności (MVP)
+
+- Generowanie losowego hasła
+- Wybór długości hasła
+- Wybór rodzaju znaków
+- Kopiowanie hasła do schowka
+- Obsługa błędów (np. brak wybranych znaków)
+
+---
 
 ## Wymagania funkcjonalne
 
@@ -26,3 +38,23 @@ Dawid Dmoch
 8. Aplikacja nie pozwala wygenerować pustego hasła.
 9. Aplikacja reaguje natychmiast po kliknięciu przycisku.
 10. Użytkownik może wygenerować kolejne hasło bez odświeżania strony.
+
+---
+
+## Stos technologiczny
+
+- Język: JavaScript  
+- Środowisko: Visual Studio Code  
+- Inne: Git, GitHub, Trello  
+
+---
+
+## Zarządzanie projektem (Trello)
+
+- Tablica Trello: Generator haseł – Dawid Dmoch
+
+---
+
+## Autor
+
+Dawid Dmoch
