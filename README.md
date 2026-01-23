@@ -1,1 +1,1 @@
-To jest WERSJA A pierwszego zdania.
+To jest WERSJA FINALNA pierwszego zdania.
