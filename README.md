@@ -1,17 +1,16 @@
+# Generator haseł
 
 [![Check links](https://github.com/DawidDmoch/cwiczenia3/actions/workflows/link-checker.yml/badge.svg)](https://github.com/DawidDmoch/cwiczenia3/actions/workflows/link-checker.yml)
 
+Projekt przedstawia prostą aplikację do generowania losowych haseł.
 
-
-To jest WERSJA B pierwszego zdania.
-
-Opis:
+Opis:  
 Repozytorium do ćwiczeń z Git i GitHub
 
-Autor:
+Autor:  
 Dawid Dmoch
 
-Wymagania funkcjonalne
+## Wymagania funkcjonalne
 
 1. Użytkownik może wygenerować losowe hasło po kliknięciu przycisku „Generuj”.
 2. Użytkownik może ustawić długość hasła (np. od 6 do 32 znaków).
@@ -27,4 +26,3 @@ Wymagania funkcjonalne
 8. Aplikacja nie pozwala wygenerować pustego hasła.
 9. Aplikacja reaguje natychmiast po kliknięciu przycisku.
 10. Użytkownik może wygenerować kolejne hasło bez odświeżania strony.
-
